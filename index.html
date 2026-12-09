@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>法要カレンダー</title>
 <meta name="description" content="命日と宗教・宗派を入れるだけで、四十九日・一周忌・三回忌などの法要の日を自動で計算。家族と共有できます。">
-<meta name="theme-color" content="#4f4570">
+<meta name="theme-color" content="#2f5b8c">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
@@ -28,12 +28,12 @@
 <style>
 
 :root{
-  --bg:#f6f3ee; --card:#fffdf9; --ink:#2b2a33; --sub:#655f70; --line:#e2dbcf;
-  --accent:#5b4b8a; --accent-soft:#ece8f5; --warn:#a2523b; --ok:#3f6e5a;
+  --bg:#f4f7fa; --card:#ffffff; --ink:#1f2933; --sub:#5b6773; --line:#dfe5ec;
+  --accent:#2f5b8c; --accent-soft:#e7eff8; --warn:#c0563a; --ok:#2f7a55;
 }
 @media (prefers-color-scheme: dark){
-  :root{ --bg:#18171c; --card:#222128; --ink:#ece9f2; --sub:#aaa6b6; --line:#34323c;
-    --accent:#b3a5e0; --accent-soft:#2e2a3d; --warn:#e08f78; --ok:#8cc4a8; }
+  :root{ --bg:#12171d; --card:#1b222a; --ink:#e7edf3; --sub:#9da9b5; --line:#2a333d;
+    --accent:#8db6e6; --accent-soft:#1f3044; --warn:#ec8f75; --ok:#86c7a5; }
 }
 *{box-sizing:border-box}
 html{font-size:17px}
@@ -53,7 +53,7 @@ main{max-width:720px;margin:0 auto;padding:14px 14px 90px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
 .empty{text-align:center;color:var(--sub);padding:36px 16px}
 .btn{border:1px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-weight:700;padding:12px 18px;border-radius:12px;cursor:pointer}
-@media (prefers-color-scheme: dark){.btn{color:#18171c}}
+@media (prefers-color-scheme: dark){.btn{color:#12171d}}
 .btn.ghost{background:transparent;color:var(--accent)}
 .btn.danger{background:transparent;border-color:var(--warn);color:var(--warn)}
 .btn.sm{padding:7px 12px;font-size:.88rem}
@@ -182,7 +182,7 @@ footer{padding:8px 18px 110px}
 .ebadge b{font-size:1.1rem}
 .ebadge.today{background:var(--warn)}
 .ebadge.soft{background:var(--accent-soft);color:var(--accent)}
-@media (prefers-color-scheme: dark){.ebadge{color:#18171c}.ebadge.soft{color:var(--accent)}}
+@media (prefers-color-scheme: dark){.ebadge{color:#12171d}.ebadge.soft{color:var(--accent)}}
 .wk{margin-top:9px;background:#fbf3e2;color:#6d4f14;border-radius:8px;padding:5px 10px;font-size:.8rem;display:flex;gap:6px;align-items:center}
 .wk svg{width:15px;height:15px;flex:none}
 @media (prefers-color-scheme: dark){.wk{background:#3a3020;color:#f1d39a}}
@@ -217,7 +217,7 @@ footer{padding:8px 18px 110px}
 .st .dot svg{width:14px;height:14px}
 .wtitle{font-size:1.1rem;font-weight:700;margin:0 0 4px}
 .navbtns{flex-direction:column;gap:10px}
-.btn.primary{background:linear-gradient(135deg,#6a59a0,#4c3d7a);border:0;padding:14px}
+.btn.primary{background:linear-gradient(135deg,#3a6aa0,#24496f);border:0;padding:14px}
 .radio-list{display:grid;gap:2px;margin-top:8px}
 .radio{display:flex;gap:12px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;padding:11px 4px;cursor:pointer}
 .radio:last-child{border-bottom:0}
@@ -279,6 +279,29 @@ footer{padding:8px 18px 110px}
 .sendlist .chk{padding:8px 4px}
 .sendbtns{display:grid;gap:8px;margin-top:12px}
 .sendprev{white-space:pre-wrap;font-family:inherit;font-size:.82rem;background:var(--bg);border-radius:8px;padding:10px;margin:6px 0 0}
+
+.hero svg{width:72px;height:72px}
+.appname{font-size:1rem!important;color:var(--accent)!important;font-weight:700;letter-spacing:.08em;margin-top:4px}
+.catch{text-align:center;font-size:1.4rem;line-height:1.55;margin:6px 0 10px}
+.lead2{text-align:center;color:var(--sub);font-size:.93rem;margin:0 0 16px}
+.lead2 b{color:var(--ink)}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 2px 10px rgba(30,60,100,.06)}
+.demo-in{font-size:.88rem;color:var(--sub);margin-bottom:8px}
+.demo-in b{color:var(--ink)}
+.demo-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+.demo-row span{width:4.5em;font-weight:700;color:var(--accent)}
+.demo-row b{flex:1;font-weight:500}
+.demo-row em{font-style:normal;background:var(--accent);color:#fff;border-radius:8px;padding:2px 8px;font-size:.8rem;font-weight:700}
+@media (prefers-color-scheme: dark){.demo-row em{color:#12171d}}
+.demo-more{font-size:.8rem;color:var(--sub);text-align:right;margin-top:4px}
+.how{margin:16px 0 6px}
+.how-t{font-weight:700;margin-bottom:4px}
+.how ol{margin:0;padding-left:1.4em}
+.how li{margin:3px 0}
+.how small{color:var(--sub)}
+.feat2{list-style:none;padding:0;margin:10px 0 4px}
+.feat2 li{display:flex;gap:8px;align-items:center;padding:3px 0;font-size:.92rem}
+.feat2 svg{width:16px;height:16px;color:var(--ok);flex:none}
 </style>
 </head>
 <body>
@@ -773,11 +796,11 @@ const IC = {
   warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.5"/></svg>',
   send:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>',
   back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
-  moon:'<svg viewBox="4 4 56 56"><path d="M36 8A22 22 0 1 0 54 44 18 18 0 0 1 36 8z" fill="#8f80c4"/></svg>',
-  hero:'<svg viewBox="4 4 56 56"><path d="M36 8A22 22 0 1 0 54 44 18 18 0 0 1 36 8z" fill="#b5abd3"/></svg>',
-  sect:'<svg viewBox="0 0 32 32" fill="none" stroke="#5b4b8a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="9" r="4"/><path d="M8 27c0-5.5 3.6-9.5 8-9.5s8 4 8 9.5z" fill="#ece8f5"/><path d="M16 18v9"/></svg>',
+  moon:'<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="9" y="14" width="46" height="41" rx="9" fill="#fff" stroke="#2f5b8c" stroke-width="3"/><path d="M18 14h28a9 9 0 0 1 9 9v4H9v-4a9 9 0 0 1 9-9z" fill="#2f5b8c"/><rect x="20" y="8" width="5" height="11" rx="2.5" fill="#2f5b8c"/><rect x="39" y="8" width="5" height="11" rx="2.5" fill="#2f5b8c"/><circle cx="19" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="27" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="37" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="45" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="19" cy="44" r="2.2" fill="#b7c6d6"/><circle cx="27" cy="44" r="2.2" fill="#b7c6d6"/><circle cx="45" cy="44" r="2.2" fill="#b7c6d6"/><circle cx="37" cy="44" r="5.6" fill="none" stroke="#2f5b8c" stroke-width="2.6"/><circle cx="37" cy="44" r="2.2" fill="#2f5b8c"/></svg>',
+  hero:'<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="9" y="14" width="46" height="41" rx="9" fill="#fff" stroke="#2f5b8c" stroke-width="3"/><path d="M18 14h28a9 9 0 0 1 9 9v4H9v-4a9 9 0 0 1 9-9z" fill="#2f5b8c"/><rect x="20" y="8" width="5" height="11" rx="2.5" fill="#2f5b8c"/><rect x="39" y="8" width="5" height="11" rx="2.5" fill="#2f5b8c"/><circle cx="19" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="27" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="37" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="45" cy="35" r="2.2" fill="#b7c6d6"/><circle cx="19" cy="44" r="2.2" fill="#b7c6d6"/><circle cx="27" cy="44" r="2.2" fill="#b7c6d6"/><circle cx="45" cy="44" r="2.2" fill="#b7c6d6"/><circle cx="37" cy="44" r="5.6" fill="none" stroke="#2f5b8c" stroke-width="2.6"/><circle cx="37" cy="44" r="2.2" fill="#2f5b8c"/></svg>',
+  sect:'<svg viewBox="0 0 32 32" fill="none" stroke="#2f5b8c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="9" r="4"/><path d="M8 27c0-5.5 3.6-9.5 8-9.5s8 4 8 9.5z" fill="#e7eff8"/><path d="M16 18v9"/></svg>',
   drive:'<svg viewBox="0 0 32 32"><path d="M11 5h10l9 15.5-5 8.5H7l-5-8.5z" fill="none"/><path d="M11 5l-9 15.5L7 29l9-15.5z" fill="#0f9d58"/><path d="M21 5H11l9 15.5h10z" fill="#ffcd40"/><path d="M7 29h18l5-8.5H12z" fill="#4285f4"/></svg>',
-  family:'<svg viewBox="0 0 32 32" fill="none" stroke="#5b4b8a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="10" r="4" fill="#ece8f5"/><circle cx="22" cy="12" r="3.2" fill="#ece8f5"/><path d="M3.5 26c.8-5 3.7-7.5 7.5-7.5s6.7 2.5 7.5 7.5M18.5 18.8c4-.3 7 2 8 6.7"/></svg>',
+  family:'<svg viewBox="0 0 32 32" fill="none" stroke="#2f5b8c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="10" r="4" fill="#e7eff8"/><circle cx="22" cy="12" r="3.2" fill="#e7eff8"/><path d="M3.5 26c.8-5 3.7-7.5 7.5-7.5s6.7 2.5 7.5 7.5M18.5 18.8c4-.3 7 2 8 6.7"/></svg>',
   google:'<svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>',
   line:'<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#06c755"/><path d="M12 5.5c-4 0-7 2.5-7 5.6 0 2.8 2.4 5.1 5.7 5.5.4.1.5.4.4.8l-.2 1.2c0 .3.2.5.5.3 2.6-1.4 7.6-4.6 7.6-7.8 0-3.1-3-5.6-7-5.6z" fill="#fff"/></svg>'
 };
@@ -1111,18 +1134,33 @@ function validStep(){
 
 /* ---------- はじめての画面 ---------- */
 function renderWelcome(){
+  // 例：今日から8日後に一周忌が来る人
+  const t = todayD(), death = addYears(addDays(t, 8), -1);
+  const ex = [['一周忌', addYears(death,1)], ['三回忌', addYears(death,2)], ['七回忌', addYears(death,6)]];
+  const fmtJ = d => `${d.getUTCFullYear()}年${d.getUTCMonth()+1}月${d.getUTCDate()}日`;
   return `<div class="welcome">
-    <div class="hero">${IC.hero}<div>法要カレンダー</div></div>
-    <h2 class="catch">大切な人の法要を、<br>忘れずに、穏やかに。</h2>
-    <p class="sub" style="font-size:.92rem">命日を入力するだけで、四十九日や一周忌などの日程を自動で計算。「あと何日」か一目でわかります。</p>
-    <div class="fcard">${IC.sect}<span>宗派・宗教に対応<small>仏教・神道・天理教・キリスト教・無宗教</small></span></div>
-    <div class="fcard">${IC.drive}<span>Googleドライブに安全に保存<small>スマホを変えても消えません</small></span></div>
-    <div class="fcard">${IC.family}<span>ご家族と共有して一緒に確認<small>招待するだけで同じ一覧が見られます</small></span></div>
+    <div class="hero">${IC.hero}<div class="appname">法要カレンダー</div></div>
+    <h2 class="catch">法要の日を、自動で計算。<br>家族みんなで忘れない。</h2>
+    <p class="lead2">亡くなった日（命日）を入れるだけで、四十九日・一周忌・三回忌などが<b>いつなのか</b>、<b>あと何日か</b>がすぐわかります。</p>
+    <div class="demo">
+      <div class="demo-in">たとえば命日が <b>${fmtJ(death)}</b> なら</div>
+      ${ex.map(([l,d],i)=>`<div class="demo-row"><span>${l}</span><b>${fmtJ(d)}</b>${i===0?'<em>あと8日</em>':''}</div>`).join('')}
+      <div class="demo-more">…と、先の法要まで全部わかります</div>
+    </div>
+    <div class="how"><div class="how-t">使い方</div>
+      <ol><li>故人の名前と命日を入れる</li><li>宗派を選ぶ<small>（わからなくても大丈夫）</small></li><li>法要の日が一覧で出る</li></ol></div>
+    <ul class="feat2">
+      <li>${IC.check}仏教・神道・キリスト教など、宗派ごとに計算</li>
+      <li>${IC.check}家族と共有して、一緒に見られる</li>
+      <li>${IC.check}スマホのカレンダーに入れて通知できる</li>
+      <li>${IC.check}無料・広告なし</li>
+    </ul>
     ${pendingOpen?'<p class="warnbox">家族から共有された一覧があります。Googleでログインすると開けます。</p>':''}
-    ${CONFIGURED?`<button class="gbtn" data-login>${IC.google}Googleでログインして始める</button>`:
+    ${CONFIGURED?`<button class="gbtn" data-login>${IC.google}Googleでログインして始める</button>
+      <p class="hint" style="text-align:center">登録した内容は、あなたのGoogleドライブに保存されます</p>`:
       `<p class="warnbox" style="margin-top:14px">まだGoogleの設定がされていないので、お試しでのみ使えます（設定手順はREADMEを見てください）。</p>`}
-    <button class="btn outline wide" data-guest style="margin-top:10px">ログインせずに試す（お試し版）</button>
-    <p class="hint">お試し版は、この端末の中だけに保存されます。あとからログインすれば、Googleドライブに移せます。</p>
+    <button class="btn outline wide" data-guest style="margin-top:8px">ログインせずに試してみる</button>
+    <p class="hint" style="text-align:center">試すだけなら登録はいりません（この端末にだけ保存されます）</p>
     <p class="hint">※日付は一般的な数え方です。正式な日程はお寺・神社・教会にご確認ください。</p>
   </div>`;
 }
