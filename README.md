@@ -17,6 +17,7 @@
 | `manifest.json` / `icon-*.png` / `apple-touch-icon.png` | ホーム画面に追加したときのアイコン |
 | `favicon.svg` / `favicon-32.png` | ブラウザのタブに出る小さいアイコン |
 | `ogp.png` | LINEやXでURLを送ったときに出る画像（1200×630） |
+| `lab/` | TSUKINO LABに載せる素材（card.png・ogp.png・screen-1〜3.png・info.json） |
 
 ---
 

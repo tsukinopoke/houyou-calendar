@@ -302,6 +302,109 @@ footer{padding:8px 18px 110px}
 .feat2{list-style:none;padding:0;margin:10px 0 4px}
 .feat2 li{display:flex;gap:8px;align-items:center;padding:3px 0;font-size:.92rem}
 .feat2 svg{width:16px;height:16px;color:var(--ok);flex:none}
+
+html{background:var(--bg);min-height:100%}
+body{min-height:100vh;word-break:auto-phrase;line-break:strict;text-wrap:pretty}
+.nw{display:inline-block}
+.hint.c{text-align:center}
+.welcome{max-width:520px;margin:0 auto;padding-top:12px}
+.catch{font-size:1.6rem!important;margin:10px 0 8px!important}
+.lead2{font-size:1rem!important;line-height:1.7}
+.demo{margin-top:6px}
+.demo-in{font-size:.85rem}
+.startbox{margin:20px 0 6px}
+.startbox .gbtn{margin-top:0}
+.startbox .btn{margin-top:6px}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.st3{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.st3 span{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+@media (prefers-color-scheme: dark){.st3 span{color:#12171d}}
+.st3 b{font-size:.88rem;line-height:1.4}
+.st3 small{font-size:.72rem;color:var(--sub);line-height:1.4}
+
+/* ===== A案：すっきり上品 ===== */
+:root{--bg:#ffffff;--card:#ffffff;--ink:#1a2633;--sub:#5b6773;--line:#e4e9ef;--accent:#24496f;--accent-soft:#eef3f8}
+@media (prefers-color-scheme: dark){:root{--bg:#11161c;--card:#161c23;--ink:#e7edf3;--sub:#9da9b5;--line:#2a333d;--accent:#9cc0ea;--accent-soft:#1d2a38}}
+body{letter-spacing:.01em}
+header{border-bottom:1px solid var(--line);padding-bottom:10px}
+.brand h1{font-size:1.05rem;letter-spacing:.08em;color:var(--accent)}
+.logo svg{width:24px;height:24px}
+main{padding:18px 20px 24px}
+.eyebrow{font-size:.68rem;letter-spacing:.25em;color:#8a97a5;font-weight:500}
+.ptitle{font-size:1.35rem;margin:2px 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ptitle small{font-size:.8rem;color:var(--sub);font-weight:400}
+.card,.pcard,.ecard{box-shadow:none;border-radius:8px}
+.btn{border-radius:6px}
+.btn.primary{background:var(--accent);border:1px solid var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){.btn.primary{color:#11161c}}
+.btn.outline{border:1px solid #c9d3de}
+.btn.dashed{border-radius:6px}
+.seg button{border-radius:6px}
+.seg button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+@media (prefers-color-scheme: dark){.seg button.on{color:#11161c}}
+nav.bottom{background:var(--card)}
+nav.bottom button{font-size:.7rem}
+nav.bottom button.on::before{height:2px}
+.notice{background:transparent;border:1px solid var(--line);color:var(--sub);border-radius:8px;margin:20px 0 0;font-size:.78rem}
+.notice svg{color:#b08a3c}
+@media (prefers-color-scheme: dark){.notice{background:transparent;color:var(--sub)}}
+/* これから */
+.mlabel{font-size:.75rem;letter-spacing:.12em;color:#8a97a5;margin:22px 0 0}
+.arow{display:flex;gap:18px;padding:18px 0;border-top:1px solid var(--ink)}
+.mlabel + .arow{margin-top:6px}
+.arow.sub-ev{border-top-color:var(--line)}
+.adate{width:62px;flex:none;line-height:1.15}
+.adate small{display:block;font-size:.75rem;color:#8a97a5}
+.adate small.sun{color:#b5483a}.adate small.sat{color:#3c62a8}
+.adate b{display:block;font-size:2rem;font-weight:700;margin:2px 0}
+.abody{flex:1;min-width:0}
+.abody > b{display:block;font-size:1.05rem}
+.alabel{display:block;font-size:.88rem;color:var(--sub);margin-top:1px}
+.ameta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:10px;font-size:.85rem}
+.ameta strong{color:var(--accent)}
+.ameta strong.today{color:var(--warn)}
+.alink{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--accent);cursor:pointer}
+.arow .wk,.arow .mvnote{margin-top:10px;background:transparent;padding:0;color:var(--sub);font-weight:400}
+.arow .mvnote{color:var(--ok);font-weight:700}
+.arow.sub-ev .adate b{font-size:1.5rem;color:var(--sub)}
+.arow.sub-ev .abody > b{font-weight:500}
+/* 一覧 */
+.pcard{border:0;border-top:1px solid var(--ink);border-radius:0;margin:0}
+.pcard:last-of-type{border-bottom:1px solid var(--line)}
+.pcard .phead{padding:16px 2px}
+.pcard .pdetail{padding:0 2px 18px}
+.tlbox{background:transparent;border:1px solid var(--line);border-radius:8px}
+.chip,.chip.mom{background:transparent;border:1px solid var(--line);color:var(--sub);font-weight:500;border-radius:4px}
+.sendbtn{background:transparent;border:1px solid var(--accent);color:var(--accent);border-radius:6px}
+.btn.dashed.wide{margin-top:16px!important}
+/* 登録 */
+.edit-card,.card{border-color:var(--line)}
+.stepper .st.done .dot,.stepper .st.cur .dot{background:var(--accent);border-color:var(--accent)}
+.radio-list .radio{border-bottom-color:var(--line)}
+.quick button,.matches button,.mvopt{border-radius:8px;border-width:1px}
+.selbox{border-radius:8px}
+/* はじめての画面 */
+.welcome{max-width:460px;margin:0 auto;padding:18px 6px 10px;text-align:left}
+.wbrand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.wbrand svg{width:30px;height:30px}
+.wcatch{font-size:1.85rem;line-height:1.45;margin:8px 0 12px;letter-spacing:.02em}
+.wlead{color:var(--sub);font-size:.95rem;line-height:1.9;margin:0}
+.wtable{margin-top:28px;border-top:1px solid var(--ink)}
+.wrow{display:flex;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.wrow span{width:76px;font-size:.85rem;color:var(--sub)}
+.wrow b{flex:1;font-weight:500;font-size:1.02rem}
+.wrow em{font-style:normal;font-size:.8rem;font-weight:700;color:var(--accent)}
+.wnote{font-size:.72rem;color:#8a97a5;margin-top:8px}
+.welcome .startbox{margin:30px 0 8px}
+.welcome .startbox .btn{padding:15px;font-size:1rem;letter-spacing:.03em}
+.welcome .startbox .btn.outline{margin-top:10px}
+.btn .gl{width:18px;height:18px;vertical-align:-4px;margin-right:8px;background:#fff;border-radius:50%;padding:1px}
+.wsec{margin-top:30px}
+.wsteps{list-style:none;counter-reset:s;padding:0;margin:8px 0 0;border-top:1px solid var(--line)}
+.wsteps li{counter-increment:s;display:flex;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.wsteps li::before{content:counter(s,decimal-leading-zero);font-size:.8rem;font-weight:700;color:var(--accent);width:22px}
+.wsteps b{font-size:.98rem}
+.wsteps span{font-size:.8rem;color:var(--sub);margin-left:auto}
 </style>
 </head>
 <body>
@@ -880,25 +983,25 @@ function renderUp(){
   evs.sort((a,b)=>a.date-b.date || rank(a.kind)-rank(b.kind));
   const seen = new Set();
   evs = evs.filter(e=>{ const k=e.p._list.id+e.p.id+iso(e.date); if (seen.has(k)) return false; seen.add(k); return true; });
-  let html = NOTICE.replace('{{WARN}}', IC.warn) + `<div class="seg">${[[90,'3か月'],[365,'1年'],[365*3,'3年'],[365*10,'10年']].map(([v,l])=>`<button data-range="${v}" class="${upRange===v?'on':''}">${l}</button>`).join('')}</div>`;
-  if (!evs.length) return html + `<div class="card empty">この期間に予定はありません</div>`;
+  let html = `<div class="eyebrow">UPCOMING</div><h2 class="ptitle">これからの法要</h2>` + `<div class="seg">${[[90,'3か月'],[365,'1年'],[365*3,'3年'],[365*10,'10年']].map(([v,l])=>`<button data-range="${v}" class="${upRange===v?'on':''}">${l}</button>`).join('')}</div>`;
+  if (!evs.length) return html + `<div class="card empty">この期間に予定はありません</div>` + NOTICE.replace('{{WARN}}', IC.warn);
   let cur = '';
   evs.forEach(e=>{
     const ym = `${e.date.getUTCFullYear()}年 ${e.date.getUTCMonth()+1}月`;
-    if (ym!==cur){ html += `<div class="mdiv">${ym}</div>`; cur=ym; }
+    if (ym!==cur){ html += `<div class="mlabel">${ym}</div>`; cur=ym; }
     const n = diffDays(t, e.date), dow = e.date.getUTCDay(), main = rank(e.kind)===0;
-    const badge = n===0 ? `<div class="ebadge today"><b>今日</b></div>` : n===1 ? `<div class="ebadge today"><b>明日</b></div>` : `<div class="ebadge ${main?'':'soft'}"><small>あと</small><b>${n}日</b></div>`;
+    const left = n===0 ? '<strong class="today">今日です</strong>' : n===1 ? '<strong class="today">明日です</strong>' : `<strong>あと${n}日</strong>`;
     const tag = e.kind==='monthly' ? '・月命日' : e.kind==='annual' ? '・毎年' : '';
     const canMv = main && e.key && e.p._list.canEdit;
     const tip = e.moved ? `<div class="mvnote">${IC.check}日にちを変更済み（本来は${mdText(e.orig)}(${DOW[e.orig.getUTCDay()]})）</div>`
       : (main && dow!==0 && dow!==6) ? `<div class="wk">${IC.bulb}直前の土日：${wkText(e.date)}</div>` : '';
-    const foot = (tip || canMv) ? `<div class="efoot">${tip || '<span></span>'}${canMv?`<button class="mvbtn" data-move="${e.p._list.id}|${e.p.id}|${esc(e.key)}">日にちを変える</button>`:''}</div>` : '';
-    html += `<div class="ecard"><div class="erow">
-      <div class="edate"><b>${mdText(e.date)}</b><span class="${dow===0?'sun':dow===6?'sat':''}">(${DOW[dow]})</span></div>
-      <div class="ebody"><b>${esc(e.p.name)}${e.p.relation?`（${esc(e.p.relation)}）`:''}</b><span>${esc(e.label)}${tag}${many?` ・${esc(e.p._list.name)}`:''}</span></div>
-      ${badge}</div>${foot}</div>`;
+    html += `<div class="arow ${main?'':'sub-ev'}">
+      <div class="adate"><small>${e.date.getUTCMonth()+1}月</small><b>${e.date.getUTCDate()}</b><small class="${dow===0?'sun':dow===6?'sat':''}">${DOW[dow]}曜日</small></div>
+      <div class="abody"><b>${esc(e.p.name)}${e.p.relation?`（${esc(e.p.relation)}）`:''}</b><span class="alabel">${esc(e.label)}${tag}${many?` ・${esc(e.p._list.name)}`:''}</span>
+        <div class="ameta">${left}${canMv?`<button class="alink" data-move="${e.p._list.id}|${e.p.id}|${esc(e.key)}">日にちを変える ›</button>`:''}</div>
+        ${tip}</div></div>`;
   });
-  return html;
+  return html + NOTICE.replace('{{WARN}}', IC.warn);
 }
 /* ---------- 一覧 ---------- */
 function recText(p){
@@ -923,7 +1026,7 @@ function renderPeople(){
     name: (a,b)=> a.p.name.localeCompare(b.p.name,'ja')
   };
   info.sort(sorters[peopleSort]);
-  let html = listSelector() + `<div class="row" style="justify-content:space-between;margin:4px 2px 8px"><b>${esc(L.name)}（${ppl.length}人）${L.canEdit?'':' <span class="chip">見るだけ</span>'}</b></div>`;
+  let html = `<div class="eyebrow">PEOPLE</div><h2 class="ptitle">登録した人<small>${esc(L.name)}・${ppl.length}人${L.canEdit?'':'（見るだけ）'}</small></h2>` + listSelector();
   if (!ppl.length) return html + `<div class="card empty">この一覧にはまだ誰もいません</div>` + (L.canEdit?`<button class="btn dashed wide" data-new>＋ 故人を新しく登録する</button>`:'') + toolsCard();
   html += `<div class="seg">${[['next','次の予定が近い順'],['date','命日が新しい順'],['name','名前順']].map(([k,l])=>`<button data-sort="${k}" class="${peopleSort===k?'on':''}">${l}</button>`).join('')}</div>`;
   const fmtJ = d => `${d.getUTCFullYear()}年${d.getUTCMonth()+1}月${d.getUTCDate()}日`;
@@ -966,7 +1069,7 @@ function renderShare(){
       <button class="btn" data-login>Googleでログイン</button></div>`;
   }
   const L = curList();
-  let html = listSelector();
+  let html = `<div class="eyebrow">SHARE</div><h2 class="ptitle">家族と共有</h2>` + listSelector();
   if (L){
     if (shareCache.listId !== L.id && !shareCache.loading && tokenValid()) loadPerms(L);
     const perms = shareCache.listId===L.id ? shareCache.perms : null;
@@ -1134,34 +1237,32 @@ function validStep(){
 
 /* ---------- はじめての画面 ---------- */
 function renderWelcome(){
-  // 例：今日から8日後に一周忌が来る人
   const t = todayD(), death = addYears(addDays(t, 8), -1);
   const ex = [['一周忌', addYears(death,1)], ['三回忌', addYears(death,2)], ['七回忌', addYears(death,6)]];
   const fmtJ = d => `${d.getUTCFullYear()}年${d.getUTCMonth()+1}月${d.getUTCDate()}日`;
+  const nw = t => `<span class="nw">${t}</span>`;
   return `<div class="welcome">
-    <div class="hero">${IC.hero}<div class="appname">法要カレンダー</div></div>
-    <h2 class="catch">法要の日を、自動で計算。<br>家族みんなで忘れない。</h2>
-    <p class="lead2">亡くなった日（命日）を入れるだけで、四十九日・一周忌・三回忌などが<b>いつなのか</b>、<b>あと何日か</b>がすぐわかります。</p>
-    <div class="demo">
-      <div class="demo-in">たとえば命日が <b>${fmtJ(death)}</b> なら</div>
-      ${ex.map(([l,d],i)=>`<div class="demo-row"><span>${l}</span><b>${fmtJ(d)}</b>${i===0?'<em>あと8日</em>':''}</div>`).join('')}
-      <div class="demo-more">…と、先の法要まで全部わかります</div>
+    <div class="wbrand">${IC.hero}<span>法要カレンダー</span></div>
+    <div class="eyebrow" style="margin-top:34px">MEMORIAL CALENDAR</div>
+    <h2 class="wcatch">${nw('大切な人の法要を、')}<br>${nw('忘れないために。')}</h2>
+    <p class="wlead">${nw('命日を入れるだけで、')}${nw('法要の日と')}${nw('「あと何日」が')}${nw('すぐにわかります。')}</p>
+    <div class="wtable">
+      ${ex.map(([l,d],i)=>`<div class="wrow"><span>${l}</span><b>${fmtJ(d)}</b>${i===0?'<em>あと8日</em>':''}</div>`).join('')}
+      <div class="wnote">例）命日が ${fmtJ(death)} の場合</div>
     </div>
-    <div class="how"><div class="how-t">使い方</div>
-      <ol><li>故人の名前と命日を入れる</li><li>宗派を選ぶ<small>（わからなくても大丈夫）</small></li><li>法要の日が一覧で出る</li></ol></div>
-    <ul class="feat2">
-      <li>${IC.check}仏教・神道・キリスト教など、宗派ごとに計算</li>
-      <li>${IC.check}家族と共有して、一緒に見られる</li>
-      <li>${IC.check}スマホのカレンダーに入れて通知できる</li>
-      <li>${IC.check}無料・広告なし</li>
-    </ul>
-    ${pendingOpen?'<p class="warnbox">家族から共有された一覧があります。Googleでログインすると開けます。</p>':''}
-    ${CONFIGURED?`<button class="gbtn" data-login>${IC.google}Googleでログインして始める</button>
-      <p class="hint" style="text-align:center">登録した内容は、あなたのGoogleドライブに保存されます</p>`:
-      `<p class="warnbox" style="margin-top:14px">まだGoogleの設定がされていないので、お試しでのみ使えます（設定手順はREADMEを見てください）。</p>`}
-    <button class="btn outline wide" data-guest style="margin-top:8px">ログインせずに試してみる</button>
-    <p class="hint" style="text-align:center">試すだけなら登録はいりません（この端末にだけ保存されます）</p>
-    <p class="hint">※日付は一般的な数え方です。正式な日程はお寺・神社・教会にご確認ください。</p>
+    <div class="startbox">
+      ${pendingOpen?'<p class="warnbox" style="margin-top:0">家族から共有された一覧があります。Googleでログインすると開けます。</p>':''}
+      ${CONFIGURED?`<button class="btn primary wide" data-login>${IC.google.replace('<svg','<svg class="gl"')}Googleでログインして始める</button>
+        <button class="btn outline wide" data-guest>ログインせずに試す</button>
+        <p class="hint">内容はあなたのGoogleドライブに保存され、${nw('スマホを変えても消えません。')}</p>`
+      :`<button class="btn primary wide" data-guest>試してみる</button>
+        <p class="hint">※Googleログインは準備中です。${nw('設定するとここにボタンが出ます。')}</p>`}
+    </div>
+    <div class="wsec">
+      <div class="eyebrow">HOW TO USE</div>
+      <ol class="wsteps"><li><b>命日を入れる</b><span>名前と亡くなった日</span></li><li><b>宗派を選ぶ</b><span>わからなくても大丈夫</span></li><li><b>法要の日がわかる</b><span>家族とも共有できる</span></li></ol>
+    </div>
+    <p class="hint">${nw('日付は一般的な数え方です。')}${nw('正式な日程は')}${nw('お寺・神社・教会に')}${nw('ご確認ください。')}</p>
   </div>`;
 }
 /* ---------- 描画 ---------- */
