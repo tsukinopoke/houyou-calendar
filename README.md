@@ -12,7 +12,8 @@
 
 | ファイル | 中身 |
 |---|---|
-| `index.html` | アプリ本体（これ1つで動きます） |
+| `index.html` | アプリ本体 |
+| `config.js` | Googleの鍵（クライアントID・APIキー・プロジェクト番号）を書くファイル |
 | `privacy.html` | プライバシーポリシー（Googleの設定で必要） |
 | `manifest.json` / `icon-*.png` / `apple-touch-icon.png` | ホーム画面に追加したときのアイコン |
 | `favicon.svg` / `favicon-32.png` | ブラウザのタブに出る小さいアイコン |
@@ -73,7 +74,7 @@
 
 ### 手順5：鍵をアプリに貼る
 
-1. GitHubで `index.html` を開き、鉛筆マーク（Edit）を押す
+1. GitHubで `config.js` を開き、鉛筆マーク（Edit）を押す
 2. 上の方にある次の部分を、手順4の値に書き換える
 
 ```js

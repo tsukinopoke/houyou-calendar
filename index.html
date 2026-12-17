@@ -419,15 +419,10 @@ nav.bottom button.on::before{height:2px}
   <button data-tab="share"><span class="ico" data-ico="users"></span>家族と共有</button>
 </div></nav>
 <div id="layer"></div>
+<script src="config.js"></script>
 <script>
-/* =========================================================
-   ★ 設定：Google Cloud で作った値をここに貼ってください（READMEの手順2〜4）
-   ========================================================= */
-const CONFIG = {
-  CLIENT_ID: 'ここにクライアントIDを貼る.apps.googleusercontent.com',
-  API_KEY:   'ここにAPIキーを貼る',
-  APP_ID:    'ここにプロジェクト番号を貼る'
-};
+/* 設定（鍵）は config.js に書きます。index.html を差し替えても鍵は消えません */
+const CONFIG = window.HOUYOU_CONFIG || { CLIENT_ID:'ここに', API_KEY:'', APP_ID:'' };
 
 /* ===== 日付（UTCで扱いタイムゾーンずれを防ぐ） ===== */
 const DOW = ['日','月','火','水','木','金','土'];
@@ -658,7 +653,8 @@ const nowISO = () => new Date().toISOString();
 const newId = () => 'p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 
 /* ---------- 状態 ---------- */
-let mode = ls.get(LS_MODE, null);          // null（はじめて） / 'guest' / 'google'
+let mode = ls.get(LS_MODE, null);          // null（ログイン前） / 'google'
+if (mode === 'guest') { mode = null; ls.del(LS_MODE); }   // お試し版は廃止。前に入れた分はログイン時にドライブへ移す
 let lists = [];                              // [{id,name,canEdit,canShare,ownedByMe,people,owner}]
 let currentId = null;
 let user = null;                             // {email,name}
@@ -1253,10 +1249,8 @@ function renderWelcome(){
     <div class="startbox">
       ${pendingOpen?'<p class="warnbox" style="margin-top:0">家族から共有された一覧があります。Googleでログインすると開けます。</p>':''}
       ${CONFIGURED?`<button class="btn primary wide" data-login>${IC.google.replace('<svg','<svg class="gl"')}Googleでログインして始める</button>
-        <button class="btn outline wide" data-guest>ログインせずに試す</button>
-        <p class="hint">内容はあなたのGoogleドライブに保存され、${nw('スマホを変えても消えません。')}</p>`
-      :`<button class="btn primary wide" data-guest>試してみる</button>
-        <p class="hint">※Googleログインは準備中です。${nw('設定するとここにボタンが出ます。')}</p>`}
+        <p class="hint">内容はあなたのGoogleドライブに保存され、${nw('スマホを変えても消えません。')}${nw('運営者が中身を見ることはありません。')}</p>`
+      :`<p class="warnbox" style="margin-top:0">ただいま準備中です。もうしばらくお待ちください。</p>`}
     </div>
     <div class="wsec">
       <div class="eyebrow">HOW TO USE</div>
@@ -1451,7 +1445,7 @@ document.addEventListener('click', async e=>{
   const d = b.dataset;
   if (d.tab){ if (d.tab==='edit'){ if (tab!=='edit' || !editing) startNew(); return; } tab = d.tab; render(); window.scrollTo(0,0); }
   else if (d.login!=null){ doLogin(); }
-  else if (d.guest!=null){ mode = 'guest'; ls.set(LS_MODE,'guest'); loadCache(); tab = 'up'; render(); }
+
   else if (d.new!=null){ if (mode==='google' && !tokenValid()){ doLogin(); return; } startNew(); }
   else if (d.range){ upRange = +d.range; render(); }
   else if (d.move){ openMove(d.move); }
